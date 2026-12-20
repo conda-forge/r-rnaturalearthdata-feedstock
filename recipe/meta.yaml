@@ -2,7 +2,7 @@
 
 package:
   name: r-rnaturalearthdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
 
 build:
   noarch: generic
-  number: 3
+  number: 4
   rpaths:
     - lib/R/lib/
     - lib/
